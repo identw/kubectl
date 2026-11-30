@@ -14,9 +14,9 @@ Images are published to:
 <!-- VERSION_TABLE:START -->
 | k8s minor branch | ghcr image | docker hub image |
 | --- | --- | --- |
-| v1.37.x | `ghcr.io/identw/kubectl:v1.37.2` | `docker.io/identw/kubectl:v1.37.2` |
-| v1.36.x | `ghcr.io/identw/kubectl:v1.36.6` | `docker.io/identw/kubectl:v1.36.6` |
-| v1.35.x | `ghcr.io/identw/kubectl:v1.35.10` | `docker.io/identw/kubectl:v1.35.10` |
+| v1.37.x | `ghcr.io/identw/kubectl:v1.37.3` | `docker.io/identw/kubectl:v1.37.3` |
+| v1.36.x | `ghcr.io/identw/kubectl:v1.36.7` | `docker.io/identw/kubectl:v1.36.7` |
+| v1.35.x | `ghcr.io/identw/kubectl:v1.35.11` | `docker.io/identw/kubectl:v1.35.11` |
 | v1.34.x | `ghcr.io/identw/kubectl:v1.34.13` | `docker.io/identw/kubectl:v1.34.13` |
 | v1.33.x | `ghcr.io/identw/kubectl:v1.33.13` | `docker.io/identw/kubectl:v1.33.13` |
 | v1.32.x | `ghcr.io/identw/kubectl:v1.32.13` | `docker.io/identw/kubectl:v1.32.13` |
