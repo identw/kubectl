@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.24.4
+FROM docker.io/alpine:3.25.0
 LABEL org.opencontainers.image.source https://github.com/identw/kubectl
 
 RUN apk add --no-cache curl bash \
